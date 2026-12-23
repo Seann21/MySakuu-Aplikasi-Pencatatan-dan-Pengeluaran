@@ -1,0 +1,213 @@
+1
+00:00:00,000 --> 00:00:02,929
+MySakuu adalah aplikasi
+keuangan pribadi.
+
+2
+00:00:02,929 --> 00:00:08,000
+Kita bisa melacak uang yang masuk
+dan keluar, sampai ke satu transaksi.
+
+3
+00:00:08,000 --> 00:00:10,770
+Dari menu Akun Demo, pilih Daftar.
+
+4
+00:00:10,770 --> 00:00:13,948
+Saya isi nama Rani Putri, alamat email,
+
+5
+00:00:13,948 --> 00:00:17,289
+lalu kata sandi minimal
+delapan karakter.
+
+6
+00:00:17,289 --> 00:00:19,000
+Klik Daftar.
+
+7
+00:00:19,000 --> 00:00:21,923
+Kita langsung masuk ke dasbor pribadi.
+
+8
+00:00:21,923 --> 00:00:24,846
+Untuk menguji login, saya keluar dulu,
+
+9
+00:00:24,846 --> 00:00:29,000
+lalu masuk lagi dengan email
+dan kata sandi yang sama.
+
+10
+00:00:29,000 --> 00:00:32,784
+Sekarang buka Kategori,
+lalu klik Tambah Kategori.
+
+11
+00:00:32,784 --> 00:00:36,114
+Saya beri nama Makan,
+pilih ikon alat makan,
+
+12
+00:00:36,114 --> 00:00:39,292
+dan tetapkan batas
+lima puluh ribu rupiah.
+
+13
+00:00:39,292 --> 00:00:43,000
+Setelah disimpan, batas
+ini berlaku setiap bulan.
+
+14
+00:00:43,000 --> 00:00:47,594
+Untuk pemasukan, saya buat kategori
+Gaji dengan ikon tas kerja.
+
+15
+00:00:47,594 --> 00:00:50,000
+Kolom anggarannya saya kosongkan.
+
+16
+00:00:50,000 --> 00:00:54,271
+Kembali ke dasbor, klik Tambah
+Transaksi, lalu pilih Pemasukan.
+
+17
+00:00:54,271 --> 00:00:58,000
+Saya masukkan lima juta
+rupiah dan pilih kategori Gaji.
+
+18
+00:00:58,000 --> 00:01:02,267
+Saya pakai tanggal hari ini,
+tulis catatan singkat, lalu simpan.
+
+19
+00:01:02,267 --> 00:01:05,000
+Saldo bulan ini menjadi
+lima juta rupiah.
+
+20
+00:01:05,000 --> 00:01:07,364
+Sekarang kita coba pengeluaran.
+
+21
+00:01:07,364 --> 00:01:10,568
+Saya masukkan lima
+puluh lima ribu rupiah,
+
+22
+00:01:10,568 --> 00:01:14,000
+pilih kategori Makan,
+lalu tulis makan siang.
+
+23
+00:01:14,000 --> 00:01:17,236
+Setelah disimpan, dasbor
+menampilkan peringatan.
+
+24
+00:01:17,236 --> 00:01:20,000
+Biaya makan sudah
+melewati batas bulanan.
+
+25
+00:01:20,000 --> 00:01:21,214
+Klik ikon lonceng.
+
+26
+00:01:21,214 --> 00:01:23,873
+Di sini terlihat selisihnya,
+lima ribu rupiah.
+
+27
+00:01:23,873 --> 00:01:26,532
+Klik pesan itu untuk
+membuka halaman Anggaran.
+
+28
+00:01:26,532 --> 00:01:30,000
+Peringatan di atas menunjukkan
+kategori yang melewati batas.
+
+29
+00:01:30,000 --> 00:01:34,965
+Setelah saya cek struk, ternyata
+harganya empat puluh lima ribu rupiah.
+
+30
+00:01:34,965 --> 00:01:40,000
+Di halaman Transaksi, klik ikon pensil,
+koreksi nominalnya, lalu simpan.
+
+31
+00:01:40,000 --> 00:01:45,214
+Saldo berubah jadi empat juta sembilan
+ratus lima puluh lima ribu rupiah.
+
+32
+00:01:45,214 --> 00:01:48,000
+Anggaran makan masih tersisa lima ribu.
+
+33
+00:01:48,000 --> 00:01:51,938
+Kalau ingin meninjau biaya
+makan saja, buka Transaksi.
+
+34
+00:01:51,938 --> 00:01:55,000
+Pilih tipe Pengeluaran
+dan kategori Makan.
+
+35
+00:01:55,000 --> 00:01:56,615
+Klik Ekspor CSV.
+
+36
+00:01:56,615 --> 00:02:00,000
+Hasilnya hanya memuat
+transaksi makan siang.
+
+37
+00:02:00,000 --> 00:02:05,000
+Untuk melihat tren beberapa bulan,
+saya keluar dan beralih ke akun demo.
+
+38
+00:02:05,000 --> 00:02:09,262
+Arahkan kursor ke batang untuk
+melihat pemasukan dan pengeluaran.
+
+39
+00:02:09,262 --> 00:02:13,000
+Di grafik donat, pilih kategori
+untuk membaca nominalnya.
+
+40
+00:02:13,000 --> 00:02:17,679
+Di halaman Laporan, saya ubah
+rentangnya jadi dua belas bulan.
+
+41
+00:02:17,679 --> 00:02:21,000
+Arahkan kursor untuk
+membandingkan arus kas,
+
+42
+00:02:21,000 --> 00:02:25,000
+atau gulir ke bawah untuk
+membaca saldo setiap bulan.
+
+43
+00:02:25,000 --> 00:02:26,500
+Itulah MySakuu.
+
+44
+00:02:26,500 --> 00:02:29,357
+Dari satu catatan
+makan siang, kita bisa
+
+45
+00:02:29,357 --> 00:02:33,000
+melihat langsung dampaknya
+pada saldo dan anggaran.

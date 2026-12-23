@@ -1,0 +1,35 @@
+My Sakuu adalah aplikasi keuangan pribadi. Kita bisa melacak uang yang masuk dan keluar, sampai ke satu transaksi.
+
+Dari menu Akun Demo, pilih Daftar. Saya isi nama Rani Putri, alamat email, lalu kata sandi minimal delapan karakter. Klik Daftar.
+
+Kita langsung masuk ke dasbor pribadi. Untuk menguji login, saya keluar dulu, lalu masuk lagi dengan email dan kata sandi yang sama.
+
+Sekarang buka Kategori, lalu klik Tambah Kategori. Saya beri nama Makan, pilih ikon alat makan, dan tetapkan batas lima puluh ribu rupiah. Setelah disimpan, batas ini berlaku setiap bulan.
+
+Untuk pemasukan, saya buat kategori Gaji dengan ikon tas kerja. Kolom anggarannya saya kosongkan.
+
+Kembali ke dasbor, klik Tambah Transaksi, lalu pilih Pemasukan. Saya masukkan lima juta rupiah dan pilih kategori Gaji.
+
+Saya pakai tanggal hari ini, tulis catatan singkat, lalu simpan. Saldo bulan ini menjadi lima juta rupiah.
+
+Sekarang kita coba pengeluaran. Saya masukkan lima puluh lima ribu rupiah, pilih kategori Makan, lalu tulis makan siang.
+
+Setelah disimpan, dasbor menampilkan peringatan. Biaya makan sudah melewati batas bulanan.
+
+Klik ikon lonceng. Di sini terlihat selisihnya, lima ribu rupiah. Klik pesan itu untuk membuka halaman Anggaran. Peringatan di atas menunjukkan kategori yang melewati batas.
+
+Setelah saya cek struk, ternyata harganya empat puluh lima ribu rupiah. Di halaman Transaksi, klik ikon pensil, koreksi nominalnya, lalu simpan.
+
+Saldo berubah jadi empat juta sembilan ratus lima puluh lima ribu rupiah. Anggaran makan masih tersisa lima ribu.
+
+Kalau ingin meninjau biaya makan saja, buka Transaksi. Pilih tipe Pengeluaran dan kategori Makan.
+
+Klik Ekspor C S V. Hasilnya hanya memuat transaksi makan siang.
+
+Untuk melihat tren beberapa bulan, saya keluar dan beralih ke akun demo.
+
+Arahkan kursor ke batang untuk melihat pemasukan dan pengeluaran. Di grafik donat, pilih kategori untuk membaca nominalnya.
+
+Di halaman Laporan, saya ubah rentangnya jadi dua belas bulan. Arahkan kursor untuk membandingkan arus kas, atau gulir ke bawah untuk membaca saldo setiap bulan.
+
+Itulah My Sakuu. Dari satu catatan makan siang, kita bisa melihat langsung dampaknya pada saldo dan anggaran.

@@ -1,0 +1,146 @@
+[
+  {
+    "start": 0,
+    "end": 8,
+    "title": "MySakuu",
+    "topic": "Keuangan pribadi",
+    "hint": "Lacak pemasukan, pengeluaran, dan sisa anggaran.",
+    "voice": "My Sakuu adalah aplikasi keuangan pribadi. Kita bisa melacak uang yang masuk dan keluar, sampai ke satu transaksi."
+  },
+  {
+    "start": 8,
+    "end": 19,
+    "title": "Buat akun",
+    "topic": "Pendaftaran",
+    "hint": "Buka Akun demo, lalu pilih Daftar.",
+    "voice": "Dari menu Akun Demo, pilih Daftar. Saya isi nama Rani Putri, alamat email, lalu kata sandi minimal delapan karakter. Klik Daftar."
+  },
+  {
+    "start": 19,
+    "end": 29,
+    "title": "Masuk kembali",
+    "topic": "Akun pribadi",
+    "hint": "Gunakan email dan kata sandi yang sama.",
+    "voice": "Kita langsung masuk ke dasbor pribadi. Untuk menguji login, saya keluar dulu, lalu masuk lagi dengan email dan kata sandi yang sama."
+  },
+  {
+    "start": 29,
+    "end": 43,
+    "title": "Buat kategori",
+    "topic": "Kategori pengeluaran",
+    "hint": "Tentukan nama, ikon, dan batas bulanan.",
+    "voice": "Sekarang buka Kategori, lalu klik Tambah Kategori. Saya beri nama Makan, pilih ikon alat makan, dan tetapkan batas lima puluh ribu rupiah. Setelah disimpan, batas ini berlaku setiap bulan."
+  },
+  {
+    "start": 43,
+    "end": 50,
+    "title": "Tambah Gaji",
+    "topic": "Kategori pemasukan",
+    "hint": "Kosongkan anggaran untuk kategori tanpa batas.",
+    "voice": "Untuk pemasukan, saya buat kategori Gaji dengan ikon tas kerja. Kolom anggarannya saya kosongkan."
+  },
+  {
+    "start": 50,
+    "end": 58,
+    "title": "Catat pemasukan",
+    "topic": "Transaksi pertama",
+    "hint": "Pilih Pemasukan, lalu masukkan nominal gaji.",
+    "voice": "Kembali ke dasbor, klik Tambah Transaksi, lalu pilih Pemasukan. Saya masukkan lima juta rupiah dan pilih kategori Gaji."
+  },
+  {
+    "start": 58,
+    "end": 65,
+    "title": "Simpan transaksi",
+    "topic": "Tanggal dan catatan",
+    "hint": "Periksa tanggal sebelum menyimpan.",
+    "voice": "Saya pakai tanggal hari ini, tulis catatan singkat, lalu simpan. Saldo bulan ini menjadi lima juta rupiah."
+  },
+  {
+    "start": 65,
+    "end": 74,
+    "title": "Catat pengeluaran",
+    "topic": "Makan siang",
+    "hint": "Masukkan Rp55.000 ke kategori Makan.",
+    "voice": "Sekarang kita coba pengeluaran. Saya masukkan lima puluh lima ribu rupiah, pilih kategori Makan, lalu tulis makan siang."
+  },
+  {
+    "start": 74,
+    "end": 80,
+    "title": "Periksa batas",
+    "topic": "Anggaran bulanan",
+    "hint": "Rp55.000 tercatat dari batas Rp50.000.",
+    "voice": "Setelah disimpan, dasbor menampilkan peringatan. Biaya makan sudah melewati batas bulanan."
+  },
+  {
+    "start": 80,
+    "end": 90,
+    "title": "Buka notifikasi",
+    "topic": "Selisih anggaran",
+    "hint": "Klik peringatan untuk membuka halaman Anggaran.",
+    "voice": "Klik ikon lonceng. Di sini terlihat selisihnya, lima ribu rupiah. Klik pesan itu untuk membuka halaman Anggaran. Peringatan di atas menunjukkan kategori yang melewati batas."
+  },
+  {
+    "start": 90,
+    "end": 100,
+    "title": "Koreksi nominal",
+    "topic": "Edit transaksi",
+    "hint": "Ubah Rp55.000 menjadi Rp45.000.",
+    "voice": "Setelah saya cek struk, ternyata harganya empat puluh lima ribu rupiah. Di halaman Transaksi, klik ikon pensil, koreksi nominalnya, lalu simpan."
+  },
+  {
+    "start": 100,
+    "end": 108,
+    "title": "Cek hasil koreksi",
+    "topic": "Saldo dan anggaran",
+    "hint": "Sisa anggaran makan sekarang Rp5.000.",
+    "voice": "Saldo berubah jadi empat juta sembilan ratus lima puluh lima ribu rupiah. Anggaran makan masih tersisa lima ribu."
+  },
+  {
+    "start": 108,
+    "end": 115,
+    "title": "Saring riwayat",
+    "topic": "Filter transaksi",
+    "hint": "Pilih Pengeluaran dan kategori Makan.",
+    "voice": "Kalau ingin meninjau biaya makan saja, buka Transaksi. Pilih tipe Pengeluaran dan kategori Makan."
+  },
+  {
+    "start": 115,
+    "end": 120,
+    "title": "Unduh CSV",
+    "topic": "Ekspor data",
+    "hint": "File hanya memuat transaksi yang lolos filter.",
+    "voice": "Klik Ekspor C S V. Hasilnya hanya memuat transaksi makan siang."
+  },
+  {
+    "start": 120,
+    "end": 125,
+    "title": "Lihat tren",
+    "topic": "Data contoh",
+    "hint": "Keluar dari akun pribadi dan pilih Coba akun demo.",
+    "voice": "Untuk melihat tren beberapa bulan, saya keluar dan beralih ke akun demo."
+  },
+  {
+    "start": 125,
+    "end": 133,
+    "title": "Baca grafik",
+    "topic": "Arus kas dan kategori",
+    "hint": "Arahkan kursor ke batang dan nama kategori.",
+    "voice": "Arahkan kursor ke batang untuk melihat pemasukan dan pengeluaran. Di grafik donat, pilih kategori untuk membaca nominalnya."
+  },
+  {
+    "start": 133,
+    "end": 145,
+    "title": "Bandingkan bulan",
+    "topic": "Laporan",
+    "hint": "Ubah rentang grafik menjadi 12 bulan.",
+    "voice": "Di halaman Laporan, saya ubah rentangnya jadi dua belas bulan. Arahkan kursor untuk membandingkan arus kas, atau gulir ke bawah untuk membaca saldo setiap bulan."
+  },
+  {
+    "start": 145,
+    "end": 153,
+    "title": "MySakuu",
+    "topic": "Penutup",
+    "hint": "Catat hari ini, tinjau setiap bulan.",
+    "voice": "Itulah My Sakuu. Dari satu catatan makan siang, kita bisa melihat langsung dampaknya pada saldo dan anggaran."
+  }
+]
